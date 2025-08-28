@@ -5,11 +5,11 @@ import NotesClient from "./Notes.client";
 export default async function NotesPage({
   params,
 }: {
-  params: Promise<{ slug?: string[] }>;
+  params: Promise<{ slug: string[] }>;
 }) {
 
   const { slug = [] } = await params;
-  const tag = slug[0] && slug[0] !== "all" ? slug[0] : undefined;
+  const tag = slug[0] && slug[0] !== "All" ? slug[0] : undefined;
 
   const queryClient = new QueryClient();
 

@@ -19,7 +19,7 @@ export default function TagsMenu() {
         <ul className={css.menu}>
           <li className={css.menuItem}>
             <Link
-              href={`/notes/filter/all`}
+              href={`/notes/filter/All`}
               className={css.menuLink} onClick={toggle}>
               All notes
             </Link>
